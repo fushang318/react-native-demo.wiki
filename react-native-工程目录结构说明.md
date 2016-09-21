@@ -94,4 +94,14 @@ npm install <package_name> --save
 比如 https://github.com/lwansbrough/react-native-camera 就是一个典型的第 4 种情况的 react native npm 包，它的 readme 中写明了如何配置，一般使用 `Manual install` 配置方式比较保险，`automatic install` 有可能会漏掉一些配置
 
 
+## 引入第三方 react native npm 源代码到版本库
+
+`ares/node_modules` 中的代码并没有提交到版本库  
+而是每次运行 `npm install` 时，都会从公网同步到 `ares/node_modules`  
+但是实际项目中，我们引入的一些第三方 react native npm 包并不能满足我们项目的需求，还需要进行一些修改才能使用  
+这个时候我们就需要把这些第三方 react native npm 包的源代码放到版本库中，方便修改使用  
+
+我们创建 `ares/libs` 目录来专门放置这些第三方 react native npm 包的源代码  
+比如 `ares/libs/react-native-barcodescanner` 目录放置的是二维码扫描的一个第三方 react native npm 包  
+ 
 
