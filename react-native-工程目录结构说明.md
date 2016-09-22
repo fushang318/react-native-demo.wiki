@@ -122,8 +122,8 @@ ares
 `ares/android` 原生 android 工程  
 `ares/ios` 原生 ios 工程  
 `ares/app` react native js 代码目录  
-`ares/node_modules` npm install 生成的
-`ares/libs` 手动引入进来的 npm 包，方便对其修改使用
+`ares/node_modules` npm install 生成的  
+`ares/libs` 手动引入进来的 npm 包，方便对其修改使用  
 `ares/package.json` npm 的包管理文件  
 `ares/index.ios.js` 在 ios 设备上运行时的入口文件  
 `ares/index.android.js` 在 android 设备上运行时的入口文件  
